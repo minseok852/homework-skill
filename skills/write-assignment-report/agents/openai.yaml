@@ -1,4 +1,4 @@
 interface:
   display_name: "과제 보고서"
-  short_description: "과제 보고서용 코드 줄별 설명과 계산 과정, 표와 수식 작성"
-  default_prompt: "$write-assignment-report 첨부한 코드에서 설명할 부분을 보여주고 줄별로 설명해 줘."
+  short_description: "수업과 과제 범위에 맞춘 기능·단계별 코드 설명 및 개선 분석"
+  default_prompt: "$write-assignment-report 과제 형식과 실습 범위에 맞춰 관련 코드를 단계별로 묶어 설명하고 필요한 표와 수식만 포함해 줘."
